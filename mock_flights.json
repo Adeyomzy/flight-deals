@@ -1,0 +1,502 @@
+[
+  {
+    "from_city": "Lagos",
+    "from_airport_code": "LOS",
+    "to_city": "Abuja",
+    "to_airport_code": "ABV",
+    "month": 1,
+    "flight_date": "2025-12-18",
+    "price": 45000,
+    "booking_link": "https://bookflight.com/abc001"
+  },
+  {
+    "from_city": "Abuja",
+    "from_airport_code": "ABV",
+    "to_city": "Lagos",
+    "to_airport_code": "LOS",
+    "month": 1,
+    "flight_date": "2025-12-19",
+    "price": 42500,
+    "booking_link": "https://bookflight.com/abc002"
+  },
+  {
+    "from_city": "Port Harcourt",
+    "from_airport_code": "PHC",
+    "to_city": "Lagos",
+    "to_airport_code": "LOS",
+    "month": 1,
+    "flight_date": "2025-12-20",
+    "price": 38000,
+    "booking_link": "https://bookflight.com/abc003"
+  },
+  {
+    "from_city": "Benin",
+    "from_airport_code": "BNI",
+    "to_city": "Abuja",
+    "to_airport_code": "ABV",
+    "month": 1,
+    "flight_date": "2025-12-21",
+    "price": 50000,
+    "booking_link": "https://bookflight.com/abc004"
+  },
+  {
+    "from_city": "Lagos",
+    "from_airport_code": "LOS",
+    "to_city": "Port Harcourt",
+    "to_airport_code": "PHC",
+    "month": 1,
+    "flight_date": "2025-12-22",
+    "price": 35500,
+    "booking_link": "https://bookflight.com/abc005"
+  },
+  {
+    "from_city": "Abuja",
+    "from_airport_code": "ABV",
+    "to_city": "Benin",
+    "to_airport_code": "BNI",
+    "month": 1,
+    "flight_date": "2025-12-23",
+    "price": 48000,
+    "booking_link": "https://bookflight.com/abc006"
+  },
+  {
+    "from_city": "Port Harcourt",
+    "from_airport_code": "PHC",
+    "to_city": "Abuja",
+    "to_airport_code": "ABV",
+    "month": 1,
+    "flight_date": "2025-12-24",
+    "price": 52000,
+    "booking_link": "https://bookflight.com/abc007"
+  },
+  {
+    "from_city": "Benin",
+    "from_airport_code": "BNI",
+    "to_city": "Lagos",
+    "to_airport_code": "LOS",
+    "month": 1,
+    "flight_date": "2025-12-25",
+    "price": 46500,
+    "booking_link": "https://bookflight.com/abc008"
+  },
+  {
+    "from_city": "Lagos",
+    "from_airport_code": "LOS",
+    "to_city": "Benin",
+    "to_airport_code": "BNI",
+    "month": 1,
+    "flight_date": "2025-12-26",
+    "price": 39000,
+    "booking_link": "https://bookflight.com/abc009"
+  },
+  {
+    "from_city": "Abuja",
+    "from_airport_code": "ABV",
+    "to_city": "Port Harcourt",
+    "to_airport_code": "PHC",
+    "month": 1,
+    "flight_date": "2025-12-27",
+    "price": 41500,
+    "booking_link": "https://bookflight.com/abc010"
+  },
+  {
+    "from_city": "Port Harcourt",
+    "from_airport_code": "PHC",
+    "to_city": "Benin",
+    "to_airport_code": "BNI",
+    "month": 1,
+    "flight_date": "2025-12-28",
+    "price": 37000,
+    "booking_link": "https://bookflight.com/abc011"
+  },
+  {
+    "from_city": "Benin",
+    "from_airport_code": "BNI",
+    "to_city": "Port Harcourt",
+    "to_airport_code": "PHC",
+    "month": 1,
+    "flight_date": "2025-12-29",
+    "price": 43000,
+    "booking_link": "https://bookflight.com/abc012"
+  },
+  {
+    "from_city": "Lagos",
+    "from_airport_code": "LOS",
+    "to_city": "Abuja",
+    "to_airport_code": "ABV",
+    "month": 1,
+    "flight_date": "2025-12-30",
+    "price": 51000,
+    "booking_link": "https://bookflight.com/abc013"
+  },
+  {
+    "from_city": "Abuja",
+    "from_airport_code": "ABV",
+    "to_city": "Lagos",
+    "to_airport_code": "LOS",
+    "month": 2,
+    "flight_date": "2026-01-02",
+    "price": 44000,
+    "booking_link": "https://bookflight.com/abc014"
+  },
+  {
+    "from_city": "Port Harcourt",
+    "from_airport_code": "PHC",
+    "to_city": "Lagos",
+    "to_airport_code": "LOS",
+    "month": 2,
+    "flight_date": "2026-01-03",
+    "price": 36500,
+    "booking_link": "https://bookflight.com/abc015"
+  },
+  {
+    "from_city": "Benin",
+    "from_airport_code": "BNI",
+    "to_city": "Abuja",
+    "to_airport_code": "ABV",
+    "month": 2,
+    "flight_date": "2026-01-04",
+    "price": 49500,
+    "booking_link": "https://bookflight.com/abc016"
+  },
+  {
+    "from_city": "Lagos",
+    "from_airport_code": "LOS",
+    "to_city": "Port Harcourt",
+    "to_airport_code": "PHC",
+    "month": 2,
+    "flight_date": "2026-01-05",
+    "price": 34000,
+    "booking_link": "https://bookflight.com/abc017"
+  },
+  {
+    "from_city": "Abuja",
+    "from_airport_code": "ABV",
+    "to_city": "Benin",
+    "to_airport_code": "BNI",
+    "month": 2,
+    "flight_date": "2026-01-06",
+    "price": 47000,
+    "booking_link": "https://bookflight.com/abc018"
+  },
+  {
+    "from_city": "Port Harcourt",
+    "from_airport_code": "PHC",
+    "to_city": "Abuja",
+    "to_airport_code": "ABV",
+    "month": 2,
+    "flight_date": "2026-01-07",
+    "price": 53000,
+    "booking_link": "https://bookflight.com/abc019"
+  },
+  {
+    "from_city": "Benin",
+    "from_airport_code": "BNI",
+    "to_city": "Lagos",
+    "to_airport_code": "LOS",
+    "month": 2,
+    "flight_date": "2026-01-08",
+    "price": 45500,
+    "booking_link": "https://bookflight.com/abc020"
+  },
+  {
+    "from_city": "Lagos",
+    "from_airport_code": "LOS",
+    "to_city": "Benin",
+    "to_airport_code": "BNI",
+    "month": 2,
+    "flight_date": "2026-01-09",
+    "price": 40000,
+    "booking_link": "https://bookflight.com/abc021"
+  },
+  {
+    "from_city": "Abuja",
+    "from_airport_code": "ABV",
+    "to_city": "Port Harcourt",
+    "to_airport_code": "PHC",
+    "month": 2,
+    "flight_date": "2026-01-10",
+    "price": 42000,
+    "booking_link": "https://bookflight.com/abc022"
+  },
+  {
+    "from_city": "Port Harcourt",
+    "from_airport_code": "PHC",
+    "to_city": "Benin",
+    "to_airport_code": "BNI",
+    "month": 2,
+    "flight_date": "2026-01-11",
+    "price": 38500,
+    "booking_link": "https://bookflight.com/abc023"
+  },
+  {
+    "from_city": "Benin",
+    "from_airport_code": "BNI",
+    "to_city": "Port Harcourt",
+    "to_airport_code": "PHC",
+    "month": 2,
+    "flight_date": "2026-01-12",
+    "price": 44500,
+    "booking_link": "https://bookflight.com/abc024"
+  },
+  {
+    "from_city": "Lagos",
+    "from_airport_code": "LOS",
+    "to_city": "Abuja",
+    "to_airport_code": "ABV",
+    "month": 2,
+    "flight_date": "2026-01-13",
+    "price": 50500,
+    "booking_link": "https://bookflight.com/abc025"
+  },
+  {
+    "from_city": "Abuja",
+    "from_airport_code": "ABV",
+    "to_city": "Lagos",
+    "to_airport_code": "LOS",
+    "month": 2,
+    "flight_date": "2026-01-14",
+    "price": 43500,
+    "booking_link": "https://bookflight.com/abc026"
+  },
+  {
+    "from_city": "Port Harcourt",
+    "from_airport_code": "PHC",
+    "to_city": "Lagos",
+    "to_airport_code": "LOS",
+    "month": 2,
+    "flight_date": "2026-01-15",
+    "price": 37500,
+    "booking_link": "https://bookflight.com/abc027"
+  },
+  {
+    "from_city": "Benin",
+    "from_airport_code": "BNI",
+    "to_city": "Abuja",
+    "to_airport_code": "ABV",
+    "month": 2,
+    "flight_date": "2026-01-16",
+    "price": 49000,
+    "booking_link": "https://bookflight.com/abc028"
+  },
+  {
+    "from_city": "Lagos",
+    "from_airport_code": "LOS",
+    "to_city": "Port Harcourt",
+    "to_airport_code": "PHC",
+    "month": 2,
+    "flight_date": "2026-01-17",
+    "price": 35000,
+    "booking_link": "https://bookflight.com/abc029"
+  },
+  {
+    "from_city": "Abuja",
+    "from_airport_code": "ABV",
+    "to_city": "Benin",
+    "to_airport_code": "BNI",
+    "month": 2,
+    "flight_date": "2026-01-18",
+    "price": 48500,
+    "booking_link": "https://bookflight.com/abc030"
+  },
+  {
+    "from_city": "Port Harcourt",
+    "from_airport_code": "PHC",
+    "to_city": "Abuja",
+    "to_airport_code": "ABV",
+    "month": 2,
+    "flight_date": "2026-01-19",
+    "price": 51500,
+    "booking_link": "https://bookflight.com/abc031"
+  },
+  {
+    "from_city": "Benin",
+    "from_airport_code": "BNI",
+    "to_city": "Lagos",
+    "to_airport_code": "LOS",
+    "month": 2,
+    "flight_date": "2026-01-20",
+    "price": 46000,
+    "booking_link": "https://bookflight.com/abc032"
+  },
+  {
+    "from_city": "Lagos",
+    "from_airport_code": "LOS",
+    "to_city": "Benin",
+    "to_airport_code": "BNI",
+    "month": 2,
+    "flight_date": "2026-01-21",
+    "price": 39500,
+    "booking_link": "https://bookflight.com/abc033"
+  },
+  {
+    "from_city": "Abuja",
+    "from_airport_code": "ABV",
+    "to_city": "Port Harcourt",
+    "to_airport_code": "PHC",
+    "month": 2,
+    "flight_date": "2026-01-22",
+    "price": 41000,
+    "booking_link": "https://bookflight.com/abc034"
+  },
+  {
+    "from_city": "Port Harcourt",
+    "from_airport_code": "PHC",
+    "to_city": "Benin",
+    "to_airport_code": "BNI",
+    "month": 2,
+    "flight_date": "2026-01-23",
+    "price": 37500,
+    "booking_link": "https://bookflight.com/abc035"
+  },
+  {
+    "from_city": "Benin",
+    "from_airport_code": "BNI",
+    "to_city": "Port Harcourt",
+    "to_airport_code": "PHC",
+    "month": 2,
+    "flight_date": "2026-01-24",
+    "price": 43500,
+    "booking_link": "https://bookflight.com/abc036"
+  },
+  {
+    "from_city": "Lagos",
+    "from_airport_code": "LOS",
+    "to_city": "Abuja",
+    "to_airport_code": "ABV",
+    "month": 2,
+    "flight_date": "2026-01-25",
+    "price": 50000,
+    "booking_link": "https://bookflight.com/abc037"
+  },
+  {
+    "from_city": "Abuja",
+    "from_airport_code": "ABV",
+    "to_city": "Lagos",
+    "to_airport_code": "LOS",
+    "month": 2,
+    "flight_date": "2026-01-26",
+    "price": 44000,
+    "booking_link": "https://bookflight.com/abc038"
+  },
+  {
+    "from_city": "Port Harcourt",
+    "from_airport_code": "PHC",
+    "to_city": "Lagos",
+    "to_airport_code": "LOS",
+    "month": 2,
+    "flight_date": "2026-01-27",
+    "price": 36500,
+    "booking_link": "https://bookflight.com/abc039"
+  },
+  {
+    "from_city": "Benin",
+    "from_airport_code": "BNI",
+    "to_city": "Abuja",
+    "to_airport_code": "ABV",
+    "month": 2,
+    "flight_date": "2026-01-28",
+    "price": 49000,
+    "booking_link": "https://bookflight.com/abc040"
+  },
+  {
+    "from_city": "Lagos",
+    "from_airport_code": "LOS",
+    "to_city": "Port Harcourt",
+    "to_airport_code": "PHC",
+    "month": 2,
+    "flight_date": "2026-01-29",
+    "price": 34500,
+    "booking_link": "https://bookflight.com/abc041"
+  },
+  {
+    "from_city": "Abuja",
+    "from_airport_code": "ABV",
+    "to_city": "Benin",
+    "to_airport_code": "BNI",
+    "month": 2,
+    "flight_date": "2026-01-30",
+    "price": 47500,
+    "booking_link": "https://bookflight.com/abc042"
+  },
+  {
+    "from_city": "Port Harcourt",
+    "from_airport_code": "PHC",
+    "to_city": "Abuja",
+    "to_airport_code": "ABV",
+    "month": 2,
+    "flight_date": "2026-01-31",
+    "price": 52500,
+    "booking_link": "https://bookflight.com/abc043"
+  },
+  {
+    "from_city": "Benin",
+    "from_airport_code": "BNI",
+    "to_city": "Lagos",
+    "to_airport_code": "LOS",
+    "month": 2,
+    "flight_date": "2026-02-01",
+    "price": 45500,
+    "booking_link": "https://bookflight.com/abc044"
+  },
+  {
+    "from_city": "Lagos",
+    "from_airport_code": "LOS",
+    "to_city": "Benin",
+    "to_airport_code": "BNI",
+    "month": 2,
+    "flight_date": "2026-02-02",
+    "price": 40000,
+    "booking_link": "https://bookflight.com/abc045"
+  },
+  {
+    "from_city": "Abuja",
+    "from_airport_code": "ABV",
+    "to_city": "Port Harcourt",
+    "to_airport_code": "PHC",
+    "month": 2,
+    "flight_date": "2026-02-03",
+    "price": 42500,
+    "booking_link": "https://bookflight.com/abc046"
+  },
+  {
+    "from_city": "Port Harcourt",
+    "from_airport_code": "PHC",
+    "to_city": "Benin",
+    "to_airport_code": "BNI",
+    "month": 2,
+    "flight_date": "2026-02-04",
+    "price": 38000,
+    "booking_link": "https://bookflight.com/abc047"
+  },
+  {
+    "from_city": "Benin",
+    "from_airport_code": "BNI",
+    "to_city": "Port Harcourt",
+    "to_airport_code": "PHC",
+    "month": 2,
+    "flight_date": "2026-02-05",
+    "price": 44000,
+    "booking_link": "https://bookflight.com/abc048"
+  },
+  {
+    "from_city": "Lagos",
+    "from_airport_code": "LOS",
+    "to_city": "Abuja",
+    "to_airport_code": "ABV",
+    "month": 2,
+    "flight_date": "2026-02-06",
+    "price": 51000,
+    "booking_link": "https://bookflight.com/abc049"
+  },
+  {
+    "from_city": "Abuja",
+    "from_airport_code": "ABV",
+    "to_city": "Lagos",
+    "to_airport_code": "LOS",
+    "month": 2,
+    "flight_date": "2026-02-07",
+    "price": 43000,
+    "booking_link": "https://bookflight.com/abc050"
+  }
+]
